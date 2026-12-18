@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 356" width="800" height="356" role="img" aria-label="Vultr 计费：关机照样扣费，删除才停止计费" font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif">
+<rect width="800" height="356" fill="#ffffff"/>
+<text x="24" y="40" font-size="20" font-weight="700" fill="#1f2328">Vultr 怎么计费：关机照样扣费，删除才停</text>
+<rect x="24" y="66" width="232" height="196" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="24" y="76" width="3" height="176" fill="#9a6700"/>
+<text x="42" y="102" font-size="17" font-weight="700" fill="#1f2328">开机（Running）</text>
+<rect x="42" y="118" width="50" height="28" rx="14" fill="#fff8c5"/>
+<text x="52" y="137" font-size="15" font-weight="700" fill="#9a6700">计费</text>
+<text x="42" y="180" font-size="14" fill="#1f2328">· 按小时算，最少 1 小时</text>
+<text x="42" y="208" font-size="14" fill="#1f2328">· 一个月最多算 672 小时</text>
+<text x="42" y="236" font-size="14" fill="#1f2328">· 每月 $5 的方案封顶 $5</text>
+<path d="M260 164.0 h18" stroke="#59636e" stroke-width="2" fill="none"/>
+<path d="M278 159.0 l7 5 l-7 5 z" fill="#59636e"/>
+<rect x="284" y="66" width="232" height="196" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="284" y="76" width="3" height="176" fill="#cf222e"/>
+<text x="302" y="102" font-size="17" font-weight="700" fill="#1f2328">关机（Stop）</text>
+<rect x="302" y="118" width="80" height="28" rx="14" fill="#ffebe9"/>
+<text x="312" y="137" font-size="15" font-weight="700" fill="#cf222e">照样计费</text>
+<text x="302" y="180" font-size="14" fill="#1f2328">· CPU、内存、硬盘、IP</text>
+<text x="302" y="208" font-size="14" fill="#1f2328">· 都还给你留着</text>
+<text x="302" y="236" font-size="14" fill="#1f2328">· 所以和开机一样收钱</text>
+<path d="M520 164.0 h18" stroke="#59636e" stroke-width="2" fill="none"/>
+<path d="M538 159.0 l7 5 l-7 5 z" fill="#59636e"/>
+<rect x="544" y="66" width="232" height="196" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="544" y="76" width="3" height="176" fill="#1a7f37"/>
+<text x="562" y="102" font-size="17" font-weight="700" fill="#1f2328">删除（Destroy）</text>
+<rect x="562" y="118" width="80" height="28" rx="14" fill="#dafbe1"/>
+<text x="572" y="137" font-size="15" font-weight="700" fill="#1a7f37">停止计费</text>
+<text x="562" y="180" font-size="14" fill="#1f2328">· 服务器和数据一起清掉</text>
+<text x="562" y="208" font-size="14" fill="#1f2328">· 要留数据先做快照</text>
+<text x="562" y="236" font-size="14" fill="#1f2328">· IP 也一起释放</text>
+<rect x="24" y="282" width="752" height="56" rx="8" fill="#ddf4ff"/>
+<text x="40" y="306" font-size="14" fill="#1f2328">另外计费：快照每 GB 每月 $0.05；保留 IP 每小时 $0.004（约每月 $3），不用也要删。</text>
+<text x="40" y="327" font-size="14" fill="#1f2328">Vultr 不退款：按需要的金额充值，用不到的服务器及时删除。</text>
+</svg>

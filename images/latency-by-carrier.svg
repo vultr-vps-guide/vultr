@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 566" width="800" height="566" role="img" aria-label="Vultr 离大陆近的 7 个机房到电信、联通、移动的平均延迟" font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif">
+<rect width="800" height="566" fill="#ffffff"/>
+<text x="24" y="40" font-size="20" font-weight="700" fill="#1f2328">Vultr 离大陆近的 7 个机房：三家运营商的平均延迟（毫秒）</text>
+<text x="24" y="66" font-size="14" fill="#59636e">全国约 290 个电信、联通、移动测试点，2026 年 12 月早上 6 点前后，越短越快</text>
+<rect x="24" y="82" width="14" height="14" rx="2" fill="#0969da"/>
+<text x="44" y="94" font-size="14" fill="#1f2328">电信</text>
+<rect x="114" y="82" width="14" height="14" rx="2" fill="#9a6700"/>
+<text x="134" y="94" font-size="14" fill="#1f2328">联通</text>
+<rect x="204" y="82" width="14" height="14" rx="2" fill="#1a7f37"/>
+<text x="224" y="94" font-size="14" fill="#1f2328">移动</text>
+<line x1="96.0" y1="110" x2="96.0" y2="536" stroke="#d1d9e0" stroke-width="1"/>
+<text x="96" y="552" font-size="12" fill="#59636e" text-anchor="middle">0</text>
+<line x1="247.0" y1="110" x2="247.0" y2="536" stroke="#d1d9e0" stroke-width="1"/>
+<text x="247" y="552" font-size="12" fill="#59636e" text-anchor="middle">100</text>
+<line x1="398.0" y1="110" x2="398.0" y2="536" stroke="#d1d9e0" stroke-width="1"/>
+<text x="398" y="552" font-size="12" fill="#59636e" text-anchor="middle">200</text>
+<line x1="549.0" y1="110" x2="549.0" y2="536" stroke="#d1d9e0" stroke-width="1"/>
+<text x="549" y="552" font-size="12" fill="#59636e" text-anchor="middle">300</text>
+<line x1="700.0" y1="110" x2="700.0" y2="536" stroke="#d1d9e0" stroke-width="1"/>
+<text x="700" y="552" font-size="12" fill="#59636e" text-anchor="middle">400</text>
+<text x="24" y="142" font-size="15" font-weight="700" fill="#1f2328">东京</text>
+<rect x="96" y="116" width="273.3" height="12" fill="#0969da"/>
+<text x="375.3" y="127" font-size="12" fill="#1f2328">181</text>
+<rect x="96" y="130" width="388.1" height="12" fill="#9a6700"/>
+<text x="490.1" y="141" font-size="12" fill="#1f2328">257</text>
+<rect x="96" y="144" width="238.6" height="12" fill="#1a7f37"/>
+<text x="340.6" y="155" font-size="12" font-weight="700" fill="#1f2328">158</text>
+<text x="24" y="202" font-size="15" font-weight="700" fill="#1f2328">大阪</text>
+<rect x="96" y="176" width="345.8" height="12" fill="#0969da"/>
+<text x="447.8" y="187" font-size="12" fill="#1f2328">229</text>
+<rect x="96" y="190" width="323.1" height="12" fill="#9a6700"/>
+<text x="425.1" y="201" font-size="12" fill="#1f2328">214</text>
+<rect x="96" y="204" width="286.9" height="12" fill="#1a7f37"/>
+<text x="388.9" y="215" font-size="12" font-weight="700" fill="#1f2328">190</text>
+<text x="24" y="262" font-size="15" font-weight="700" fill="#1f2328">首尔</text>
+<rect x="96" y="236" width="296.0" height="12" fill="#0969da"/>
+<text x="398" y="247" font-size="12" fill="#1f2328">196</text>
+<rect x="96" y="250" width="598.0" height="12" fill="#9a6700"/>
+<text x="700" y="261" font-size="12" fill="#1f2328">396</text>
+<rect x="96" y="264" width="247.6" height="12" fill="#1a7f37"/>
+<text x="349.6" y="275" font-size="12" font-weight="700" fill="#1f2328">164</text>
+<text x="24" y="322" font-size="15" font-weight="700" fill="#1f2328">新加坡</text>
+<rect x="96" y="296" width="528.5" height="12" fill="#0969da"/>
+<text x="630.5" y="307" font-size="12" fill="#1f2328">350</text>
+<rect x="96" y="310" width="302.0" height="12" fill="#9a6700"/>
+<text x="404" y="321" font-size="12" fill="#1f2328">200</text>
+<rect x="96" y="324" width="255.2" height="12" fill="#1a7f37"/>
+<text x="357.2" y="335" font-size="12" font-weight="700" fill="#1f2328">169</text>
+<text x="24" y="382" font-size="15" font-weight="700" fill="#1f2328">洛杉矶</text>
+<rect x="96" y="356" width="289.9" height="12" fill="#0969da"/>
+<text x="391.9" y="367" font-size="12" font-weight="700" fill="#1f2328">192</text>
+<rect x="96" y="370" width="383.5" height="12" fill="#9a6700"/>
+<text x="485.5" y="381" font-size="12" fill="#1f2328">254</text>
+<rect x="96" y="384" width="300.5" height="12" fill="#1a7f37"/>
+<text x="402.5" y="395" font-size="12" fill="#1f2328">199</text>
+<text x="24" y="442" font-size="15" font-weight="700" fill="#1f2328">硅谷</text>
+<rect x="96" y="416" width="262.7" height="12" fill="#0969da"/>
+<text x="364.7" y="427" font-size="12" font-weight="700" fill="#1f2328">174</text>
+<rect x="96" y="430" width="286.9" height="12" fill="#9a6700"/>
+<text x="388.9" y="441" font-size="12" fill="#1f2328">190</text>
+<rect x="96" y="444" width="302.0" height="12" fill="#1a7f37"/>
+<text x="404" y="455" font-size="12" fill="#1f2328">200</text>
+<text x="24" y="502" font-size="15" font-weight="700" fill="#1f2328">西雅图</text>
+<rect x="96" y="476" width="317.1" height="12" fill="#0969da"/>
+<text x="419.1" y="487" font-size="12" fill="#1f2328">210</text>
+<rect x="96" y="490" width="401.7" height="12" fill="#9a6700"/>
+<text x="503.7" y="501" font-size="12" fill="#1f2328">266</text>
+<rect x="96" y="504" width="292.9" height="12" fill="#1a7f37"/>
+<text x="394.9" y="515" font-size="12" font-weight="700" fill="#1f2328">194</text>
+</svg>
